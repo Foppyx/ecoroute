@@ -25,7 +25,7 @@ EcoRoute is a sustainable travel website created as a final project for a Web De
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/USERNAME/ecoroute.git
+git clone https://github.com/Foppyx/ecoroute.git
 ```
 
 2. Navigate to the project directory:
