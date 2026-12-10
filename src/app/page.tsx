@@ -251,6 +251,10 @@ export default function HomePage() {
             description="Countries you can travel to."
           />
 
+          <div className="mt-8">
+            <DestinationFilters activities={activities} selectedActivity={selectedActivity} onSelectActivity={setSelectedActivity} />
+          </div>
+
           <div className="mx-auto mt-12 grid max-w-6xl gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {filteredDestinations.map((destination) => (
               <DestinationsCard
